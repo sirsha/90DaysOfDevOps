@@ -17,7 +17,7 @@
 
    * After updating pull request
 
-   ![snapshot](images/docker67.png)
+   ![snapshot](images/.png)
 
 ---
 
@@ -41,7 +41,7 @@
 
    [manual.yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/manual.yml)
 
-   ![snapshot](images/docker68.png)
+   ![snapshot](images/docker67.png)
 
 ---
 
@@ -52,12 +52,12 @@ Create `.github/workflows/matrix.yml` that:
 2. Each job installs Python and prints the version
 3. Watch all 3 run in parallel
 
-   ![snapshot](images/docker69.png)
+   ![snapshot](images/docker68.png)
 
 Then extend the matrix to also include 2 operating systems — how many total jobs run now?
    * Total jobs run **6**
 
-   ![snapshot](images/docker70.png)
+   ![snapshot](images/docker69.png)
 
 ---
 
@@ -65,16 +65,16 @@ Then extend the matrix to also include 2 operating systems — how many total jo
 1. In your matrix, **exclude** one specific combination (e.g., Python 3.10 on Windows)
    * After adding exclude for python-3.10 on macos it skipped that job.
 
-   ![snapshot](images/docker71.png)
+   ![snapshot](images/docker70.png)
 
 2. Set `fail-fast: false` — trigger a failure in one job and observe what happens to the rest
    * **fal-fast: false**
 
-      ![snapshot](images/docker73.png)
+      ![snapshot](images/docker71.png)
 
    * **fail-fast: true**
 
-      ![snapshot](images/true.png)
+      ![snapshot](images/docker73.png)
 
 3. Write in your notes: What does `fail-fast: true` (the default) do vs `false`?
    * `fail-fast: true`: If one job in matrix fails other remaining jobs are 
