@@ -9,15 +9,15 @@
 
 **Verify:** Does it show up on the PR page? - **YES**
 
-   [pr-check.yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/pr-check.yml)
+   [pr-check.yml file](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/pr-check.yml)
 
    * After creating pull request
 
-   ![snapshot](images/docker66.png)
+   ![snapshot](images/docker65.png)
 
    * After updating pull request
 
-   ![snapshot](images/.png)
+   ![snapshot](images/docker66.png)
 
 ---
 
@@ -27,7 +27,7 @@
 3. Write in your notes: What is the cron expression for every Monday at 9 AM?
      > 0 9 * * 1
 
-   [schedule.yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/schedule.yml)
+   [schedule.yml file](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/schedule1.yml)
 
 ---
 
@@ -39,7 +39,7 @@
 
 **Verify:** Can you trigger it manually and see your input printed?
 
-   [manual.yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/manual.yml)
+   [manual.yml file](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/manual.yml)
 
    ![snapshot](images/docker67.png)
 
@@ -82,5 +82,5 @@ Then extend the matrix to also include 2 operating systems — how many total jo
    * `fail-fast: false`: Even if one job fails in matrix other jobs continue
       running until completion.
 
-   [matix yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/matrix.yml)
+   [matix yml file](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/matrix.yml)
 ---
