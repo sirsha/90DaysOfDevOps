@@ -11,7 +11,7 @@
    - The current user running the job
 3. Watch all 3 run in parallel
 
-   [GitHub-Hosted Runners demo](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/0ad39cbcad0ba600223ccd6b87d87cfb7da699ef/.github/workflows/github-hosted.yml)
+   [GitHub-Hosted Runners demo](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/github_hosted.yml)
 
    ![snapshot](images/docker45.png)
 
@@ -32,9 +32,9 @@ Write in your notes: What is a GitHub-hosted runner? Who manages it?
    - Node version
    - Git version
 
-   [Pre-installed yaml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/0ac4b4d1f36066fc26c6367f38d61d0d14d28ddc/.github/workflows/pre-installed.yml)
+   [Pre-installed yaml file](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/pre-installed.yml)
 
-   ![snapshot](images/docker46.png)
+   ![snapshot](images/docker48.png)
 
 2. Look up the GitHub docs for the full list of pre-installed software on `ubuntu-latest`
 
@@ -55,7 +55,7 @@ Write in your notes: Why does it matter that runners come with tools pre-install
 
 **Verify:** Your runner appears in the Runners list with a green dot.
 
-   ![snapshot](images/docker47.png)
+   ![snapshot](images/docker46.png)
 
 ---
 
@@ -70,11 +70,11 @@ Write in your notes: Why does it matter that runners come with tools pre-install
 
 **Verify:** Check your machine — is the file there? - **YES**
 
-   [self-hosted yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/self-hosted.yml)
+   [self-hosted yml file](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/self-hosted.yml)
 
-   ![snapshot](images/4-a.png)
+   ![snapshot](images/docker47.png)
 
-   ![snapshot](images/4-b.png)
+   ![snapshot](images/docker49.png)
 
 ---
 
@@ -100,5 +100,6 @@ Fill this in your notes:
 | Good for | Small independent jobs, quick CI/CD setup | Production workloads, specialized environments |
 | Security concern | Controlled by GitHub —so must be handled carefully | Our responsibility — we must secure the machine, patch OS/tools, and protect secrets |
 
+  ![snapshot](images/docker50.png)
 ---
 
