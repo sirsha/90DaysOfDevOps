@@ -86,6 +86,7 @@ Write in your notes: Why does it matter that runners come with tools pre-install
 Write in your notes: Why are labels useful when you have multiple self-hosted runners?
   * When you have multiple self‑hosted runners, labels let you choose exactly 
     which runner should execute a job.
+    ![snapshot](images/docker50.png)
 
 ---
 
@@ -100,6 +101,6 @@ Fill this in your notes:
 | Good for | Small independent jobs, quick CI/CD setup | Production workloads, specialized environments |
 | Security concern | Controlled by GitHub —so must be handled carefully | Our responsibility — we must secure the machine, patch OS/tools, and protect secrets |
 
-  ![snapshot](images/docker50.png)
+  
 ---
 
