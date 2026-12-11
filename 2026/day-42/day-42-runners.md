@@ -13,7 +13,7 @@
 
    [GitHub-Hosted Runners demo](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/0ad39cbcad0ba600223ccd6b87d87cfb7da699ef/.github/workflows/github-hosted.yml)
 
-   ![snapshot](images/1.png)
+   ![snapshot](images/docker45.png)
 
 Write in your notes: What is a GitHub-hosted runner? Who manages it?
    * A GitHub‑hosted runner is a temporary virtual machine (VM) or container that 
@@ -34,7 +34,7 @@ Write in your notes: What is a GitHub-hosted runner? Who manages it?
 
    [Pre-installed yaml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/0ac4b4d1f36066fc26c6367f38d61d0d14d28ddc/.github/workflows/pre-installed.yml)
 
-   ![snapshot](images/2.png)
+   ![snapshot](images/docker46.png)
 
 2. Look up the GitHub docs for the full list of pre-installed software on `ubuntu-latest`
 
@@ -55,7 +55,7 @@ Write in your notes: Why does it matter that runners come with tools pre-install
 
 **Verify:** Your runner appears in the Runners list with a green dot.
 
-   ![snapshot](images/3.png)
+   ![snapshot](images/docker47.png)
 
 ---
 
