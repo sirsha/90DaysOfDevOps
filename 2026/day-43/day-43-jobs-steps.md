@@ -21,7 +21,7 @@ Create `.github/workflows/multi-job.yml` with 3 jobs:
 
 > Multi-Job Workflow:
 >
-> [Click here to view the workflow file.](./workflows/multi-job.yml)
+> [Click here to view the workflow file.](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/multi-job.yml)
 
 ![Task 1 - Multi Job Workflow](./images/docker44.png)
 
@@ -49,7 +49,7 @@ Then use GitHub context variables to print the commit SHA and actor.
 
 > Environment Variables Workflow:
 >
-> [Click here to view the workflow file.](./workflows/env-vars.yml)
+> [Click here to view the workflow file.](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/environment.yml)
 
 ![Task 2 - Environment Variables](./images/docker45.png)
 
@@ -71,7 +71,7 @@ Then use GitHub context variables to print the commit SHA and actor.
 
 > Job Outputs Workflow:
 >
-> [Click here to view the workflow file.](./workflows/job-outputs.yml)
+> [Click here to view the workflow file.](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/output.yml)
 
 ![Task 3 - Generate Date Output](./images/docker46.png)
 
@@ -100,7 +100,7 @@ In a workflow, add:
 
 > Conditionals Workflow:
 >
-> [Click here to view the workflow file.](./workflows/conditionals.yml)
+> [Click here to view the workflow file.](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/conditions.yml)
 
 ![Main Branch Condition](./images/docker47.png)
 
@@ -139,7 +139,7 @@ Create `.github/workflows/smart-pipeline.yml` that:
 
 > Smart Pipeline Workflow:
 >
-> [Click here to view the workflow file.](./workflows/smart-pipeline.yml)
+> [Click here to view the workflow file.](https://github.com/sirsha/github-actions-practice/blob/main/.github/workflows/smart-pipeline.yml)
 
 ### Failed Pipeline
 
