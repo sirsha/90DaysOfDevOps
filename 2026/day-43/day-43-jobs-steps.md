@@ -23,7 +23,7 @@ Create `.github/workflows/multi-job.yml` with 3 jobs:
 >
 > [Click here to view the workflow file.](./workflows/multi-job.yml)
 
-![Task 1 - Multi Job Workflow](./images/01-task-1-multi-job.png)
+![Task 1 - Multi Job Workflow](./images/docker44.png)
 
 ---
 
@@ -51,7 +51,7 @@ Then use GitHub context variables to print the commit SHA and actor.
 >
 > [Click here to view the workflow file.](./workflows/env-vars.yml)
 
-![Task 2 - Environment Variables](./images/02-task-2-env-var.png)
+![Task 2 - Environment Variables](./images/docker45.png)
 
 ---
 
@@ -73,9 +73,9 @@ Then use GitHub context variables to print the commit SHA and actor.
 >
 > [Click here to view the workflow file.](./workflows/job-outputs.yml)
 
-![Task 3 - Generate Date Output](./images/03-task-3-job-output.png)
+![Task 3 - Generate Date Output](./images/docker46.png)
 
-![Task 3 - Display Date Output](./images/04-task-3.1-display-date-output.png)
+
 
 ---
 
@@ -102,13 +102,14 @@ In a workflow, add:
 >
 > [Click here to view the workflow file.](./workflows/conditionals.yml)
 
-![Main Branch Condition](./images/05-task-4.1-main-branch.png)
+![Main Branch Condition](./images/docker47.png)
 
-![Previous Step Failed](./images/06-task-4.2-previous-failed-step.png)
+![Previous Step Failed](./images/docker48.png)
 
-![Push Event Condition](./images/07-task-4.3-push-event.png)
+![Push Event Condition](./images/docker49.png)
+![Push Event Condition](./images/docker50.png)
 
-![Continue On Error](./images/08-task-4.4-continue-on-error.png)
+![Continue On Error](./images/docker51.png)
 
 ---
 
@@ -144,38 +145,38 @@ Create `.github/workflows/smart-pipeline.yml` that:
 
 > The `lint` job was intentionally failed to demonstrate that dependent jobs (`generate-version`, `deploy`, and `summary`) are automatically skipped when a required job does not complete successfully.
 
-![Smart Pipeline Failed](./images/09-task-5.0-smart-pipeline-failed.png)
+![Smart Pipeline Failed](./images/docker57.png)
 
 ### Successful Pipeline
 
 > All jobs completed successfully, and the Smart Pipeline executed in the expected order.
 
-![Smart Pipeline Passed](./images/09-task-5.1-smart-pipeline-passed.png)
+![Smart Pipeline Passed](./images/docker58.png)
 
 ### Workflow Jobs
 
 - **Build Job** – Builds the application.
 
-![Build Job](./images/10-task-5.2-build.png)
+![Build Job](./images/docker59.png)
 
 - **Lint Job** – Performs lint checks on the application.
 
-![Lint Job](./images/11-task-5.3-lint.png)
+![Lint Job](./images/docker60.png)
 
 - **Test Job** – Runs the application's test stage.
 
-![Test Job](./images/12-task-5.4-test.png)
+![Test Job](./images/docker61.png)
 
 - **Generate Version Job** – Generates and shares the application version using job outputs.
 
-![Generate Version Job](./images/13-task-5.5-generate-version.png)
+![Generate Version Job](./images/docker62.png)
 
 - **Deploy Job** – Simulates the deployment process using the generated application version.
 
-![Deploy Job](./images/14-task-5.6-deploy.png)
+![Deploy Job](./images/docker63.png)
 
 - **Summary Job** – Displays the pipeline summary, including branch information, commit details, deployment environment, and application version.
 
-![Summary Job](./images/15-task-5.7-summary.png)
+![Summary Job](./images/docker64.png)
 
 ---
