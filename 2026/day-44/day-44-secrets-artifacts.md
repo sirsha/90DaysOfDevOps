@@ -14,6 +14,7 @@ Write in your notes: Why should you never print secrets in CI logs?
    [secrets yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/4bc8feab6cec7f4a2f445dc1c3db928cb989842c/.github/workflows/first-secret.yml)
    
    ![snapshot](images/docker60.png)
+   ![snapshot](images/docker61.png)
 
 ---
 
@@ -24,15 +25,15 @@ Write in your notes: Why should you never print secrets in CI logs?
 
    * Added docker username as environment variable
 
-   ![snapshot](images/2-a.png)
+   ![snapshot](images/docker62.png)
 
    * Added dockerhub token as environment variable
 
-   ![snapshot](images/2-b.png) 
+   ![snapshot](images/docker60.png) 
 
    [Using secrets yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/f6de0423c804a35b23492c67cbd231a6763570b0/.github/workflows/using-secrets.yml)
 
-   ![snapshot](images/2-c.png)
+   ![snapshot](images/docker63.png)
 
 ---
 
@@ -45,9 +46,9 @@ Write in your notes: Why should you never print secrets in CI logs?
 
    [Upload aartifacts yml life](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/cdaaf9cc8f038ee6c2930f08823b9ce1c9c7c20f/.github/workflows/artifacts.yml)
 
-   ![snapshot](images/3-a.png) 
+   ![snapshot](images/docker64.png) 
 
-   ![snapshot](images/3-b.png) 
+   ![snapshot](images/docker65.png) 
    
 ---
 
@@ -57,9 +58,11 @@ Write in your notes: Why should you never print secrets in CI logs?
 
    [Download artifacts yml](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/fc38fc7455b001b3a637b089884e01e7a4b6fb02/.github/workflows/copy-artifacts.yml)
 
-   ![snapshot](images/4-a.png) 
+   ![snapshot](images/docker66.png) 
 
-   ![snapshot](images/4-b.png) 
+   ![snapshot](images/docker67.png)
+   ![snapshot](images/docker68.png) 
+
 
 Write in your notes: When would you use artifacts in a real pipeline?
    * They’re used when you need to persist and share files across jobs that don’t run in the same execution environment.
@@ -76,10 +79,10 @@ Take any script from your earlier days (Python or Shell) and run it in CI:
    - Fails the pipeline if the script exits with a non-zero code
 3. Intentionally break the script — verify the pipeline goes red
 4. Fix it — verify it goes green again
-
-   ![snapshot](images/5-b.png) 
-
-   ![snapshot](images/5-a.png)
+![snapshot](images/docker69.png)
+![snapshot](images/docker70.png)
+   
+   
 
 ---
 
@@ -95,7 +98,7 @@ Take any script from your earlier days (Python or Shell) and run it in CI:
 
    [cache yml file](https://github.com/Afroz-J-Shaikh/github-actions-practice/blob/main/.github/workflows/caching.yml)
 
-   ![snapshot](images/6.png)
+   ![snapshot](images/docker71.png)
 
 ---
 
